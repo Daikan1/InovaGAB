@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/light_gray">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/primary"
+        android:padding="24dp"
+        android:layout_marginBottom="24dp">
+
+        <TextView
+            android:id="@+id/tvBemVindo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bem-vindo!"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvPerfil"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Perfil: OPERADOR"
+            android:textColor="@color/white"
+            android:textSize="14sp"/>
+    </LinearLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnIdeias"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="💡 Ideias de Inovação"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/operator_color"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnProjetos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📋 Projetos e Iniciativas"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/manager_color"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnDashboard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📊 Dashboard"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/leader_color"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnOrientacoes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🎯 Orientações Estratégicas"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/success"
+        android:padding="16dp"/>
+
+</LinearLayout>
